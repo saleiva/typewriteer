@@ -43,7 +43,7 @@ The numbers that control the look are at the top of `build.py`.
 - The wear looks random but isn't: the same line always prints the same way.
 - Typing never changes earlier letters on the line. Editing mid-line changes a few of the letters after it, and rewrapping text changes some too.
 - It covers basic Latin and Spanish. Other characters show a clean letter.
-- It works in Chrome. An earlier version was checked in Safari, and the current one hasn't been yet. Firefox, Figma and Word are untested.
+- Real fading needs the COLRv1 colour format, which Safari doesn’t support so it gets one where thin strokes and small gaps suggest it.
 
 ## Credits
 
