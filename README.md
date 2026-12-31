@@ -32,7 +32,7 @@ In `fonts/`:
 ## Build
 
 ```sh
-pip install -r requirements.txt
+pip install brotli==1.2.1 fonttools==4.69.1 shapely==2.2.0
 python build.py
 ```
 
